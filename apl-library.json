@@ -1,0 +1,20 @@
+{
+  "name": "json_minify",
+  "package": "JSON-minify",
+  "version": "1.0.0",
+  "title": "مكتبة json_minify — مكتبة json_minify للغة APL للغة APL",
+  "description": "مكتبة json_minify للغة APL. كلمات عربية للغة APL تلف حزمة json_minify.",
+  "entry": "json_minify_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "JSON-minify"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "json_minify"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-json_minify"
+}
